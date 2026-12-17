@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./profile/cards/01-header.svg" width="100%" alt="Sivakumar (Siva) — Flutter Full Stack Developer Header" />
+  <img src="./profile/cards/01-header.svg" width="100%" alt="Sivakumar S — Flutter Full Stack Developer Header" />
 </p>
 
 <p align="center">
@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="./profile/cards/02-about-chat.svg" width="100%" alt="About Sivakumar (Siva) — Interactive Chat" />
+  <img src="./profile/cards/02-about-chat.svg" width="100%" alt="About Sivakumar S — Interactive Chat" />
 </p>
 
 <p align="center">
