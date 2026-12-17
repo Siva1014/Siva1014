@@ -113,6 +113,6 @@ text{user-select:none;}
 <text x="532" y="336" font-family="'Fragment Mono',monospace" font-weight="400" font-size="11" fill="#A29C94" text-anchor="middle">1.3 yrs on GitHub</text>
 <text x="532" y="356" font-family="'Fragment Mono',monospace" font-weight="400" font-size="11" fill="#A29C94" text-anchor="middle">749 yearly contribs</text>
 <line x1="28" y1="392" x2="602" y2="392" stroke="#26292E" stroke-width="1"/>
-<text x="28" y="414" font-family="'Fragment Mono',monospace" font-weight="400" font-size="10.8" fill="#A29C94">Live GitHub GraphQL metrics</text>
+<text x="28" y="414" font-family="'Fragment Mono',monospace" font-weight="400" font-size="10.8" fill="#A29C94">Live public GitHub metrics</text>
 <text x="602" y="414" font-family="'Fragment Mono',monospace" font-weight="400" font-size="10.8" fill="#FF8A3D" text-anchor="end">joined 2025</text>
 </svg>

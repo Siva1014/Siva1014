@@ -2244,7 +2244,12 @@ def render_languages(cfg: Dict[str, Any], data: ProfileData, fonts: FontEngine) 
     if use_custom:
         total_pct = max(0.001, sum(float(item["pct"]) for item in custom_langs))
         langs_entries = [
-            (str(item["name"]), float(item["pct"]) / total_pct, str(item.get("tag", "")))
+            (
+                str(item["name"]),
+                float(item["pct"]) / total_pct,
+                float(item["pct"]),
+                str(item.get("tag", "")),
+            )
             for item in custom_langs[:6]
         ]
         total_bytes = 0
@@ -2257,7 +2262,10 @@ def render_languages(cfg: Dict[str, Any], data: ProfileData, fonts: FontEngine) 
             other_sum = sum(v for _, v in langs[5:])
             langs = top5 + [("Other", other_sum)]
         total_bytes = max(1, sum(v for _, v in langs))
-        langs_entries = [(lname, bsize / total_bytes, fmt_bytes(bsize)) for lname, bsize in langs]
+        langs_entries = [
+            (lname, bsize / total_bytes, (bsize / total_bytes) * 100.0, fmt_bytes(bsize))
+            for lname, bsize in langs
+        ]
 
     cx, cy = 204.0, 214.0
     rx_o, ry_o = 136.0, 74.0
@@ -2277,7 +2285,7 @@ def render_languages(cfg: Dict[str, Any], data: ProfileData, fonts: FontEngine) 
     # Compute slice angle spans starting at angle 0.08*pi (so top language sits proudly in the front-bottom!)
     slices = []
     cur_ang = 0.08 * math.pi
-    for idx, (lname, frac, sub_lbl) in enumerate(langs_entries):
+    for idx, (lname, frac, disp_pct, sub_lbl) in enumerate(langs_entries):
         span = max(0.06, frac * 2.0 * math.pi)
         col = LANG_PALETTE[idx % len(LANG_PALETTE)]
         slices.append(
@@ -2285,7 +2293,7 @@ def render_languages(cfg: Dict[str, Any], data: ProfileData, fonts: FontEngine) 
                 "idx": idx,
                 "name": lname,
                 "sub_lbl": sub_lbl,
-                "pct": frac * 100.0,
+                "pct": disp_pct,
                 "a0": cur_ang,
                 "a1": cur_ang + span,
                 "col": col,
