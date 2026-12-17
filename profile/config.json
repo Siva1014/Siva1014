@@ -1,0 +1,347 @@
+{
+  "username": "Siva1014",
+  "repo": "Siva1014/Siva1014",
+  "name": "Sivakumar (Siva)",
+  "short_name": "Siva",
+  "role": "Flutter Full Stack Developer",
+  "experience": "1+ Year Experience",
+  "location": "Pondicherry, India",
+  "college": "Christ College of Engineering and Technology",
+  "college_years": "2020–2024",
+  "status_bubble": "Building with Flutter",
+  "currently_learning": [
+    "Node.js",
+    "Backend Development"
+  ],
+  "top_skills": [
+    "Flutter",
+    "Dart",
+    "Riverpod",
+    "Firebase",
+    "Cloud Firestore",
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "React",
+    "Vite",
+    "Git",
+    "GitHub",
+    "VS Code",
+    "Android Studio"
+  ],
+  "header_roles": [
+    "Flutter Full Stack Developer",
+    "Mobile & Web App Builder",
+    "Exploring Node.js & Backend",
+    "Shipping Production Apps"
+  ],
+  "header_orbit_icons": [
+    "flutter",
+    "dart",
+    "riverpod",
+    "firebase",
+    "react",
+    "javascript",
+    "vite",
+    "nodedotjs"
+  ],
+  "chat": {
+    "status": "online · usually replies in a commit",
+    "location_tag": "pondicherry · ist",
+    "messages": [
+      {
+        "sender": "guest",
+        "text": "Hey Siva! What do you work on?",
+        "time": "10:01"
+      },
+      {
+        "sender": "siva",
+        "text": "I'm a Flutter Full Stack Developer with 1+ year of experience building apps and websites.",
+        "time": "10:01"
+      },
+      {
+        "sender": "guest",
+        "text": "Where are you based & where did you study?",
+        "time": "10:02"
+      },
+      {
+        "sender": "siva",
+        "text": "Pondicherry, India — graduated from Christ College of Engineering and Technology (2020–2024).",
+        "time": "10:02"
+      },
+      {
+        "sender": "guest",
+        "text": "What's your core development stack?",
+        "time": "10:03"
+      },
+      {
+        "sender": "siva",
+        "text": "Flutter, Dart, Riverpod, Firebase & Cloud Firestore — plus React, Vite, HTML, CSS & JS.",
+        "time": "10:03"
+      },
+      {
+        "sender": "guest",
+        "text": "What are you learning right now?",
+        "time": "10:04"
+      },
+      {
+        "sender": "siva",
+        "text": "Leveling up in Node.js and Backend Development to build complete, scalable systems.",
+        "time": "10:04"
+      }
+    ]
+  },
+  "tech_rings": [
+    {
+      "title": "CORE SKILLS · MOBILE & FIREBASE",
+      "color": "#FF8A3D",
+      "direction": 1,
+      "duration": 26,
+      "learning": false,
+      "items": [
+        { "icon": "flutter", "label": "Flutter" },
+        { "icon": "dart", "label": "Dart" },
+        { "icon": "riverpod", "label": "Riverpod" },
+        { "icon": "firebase", "label": "Firebase" },
+        { "icon": "firestore", "label": "Firestore" },
+        { "icon": "androidstudio", "label": "Android Studio" },
+        { "icon": "android", "label": "Android" },
+        { "icon": "googleplay", "label": "Google Play" },
+        { "icon": "materialdesign", "label": "Material" },
+        { "icon": "gradle", "label": "Gradle" },
+        { "icon": "devtools", "label": "DevTools" },
+        { "icon": "json", "label": "JSON" }
+      ]
+    },
+    {
+      "title": "CORE SKILLS · WEB & DEV TOOLS",
+      "color": "#8FD694",
+      "direction": -1,
+      "duration": 30,
+      "learning": false,
+      "items": [
+        { "icon": "html5", "label": "HTML5" },
+        { "icon": "css", "label": "CSS3" },
+        { "icon": "javascript", "label": "JavaScript" },
+        { "icon": "react", "label": "React" },
+        { "icon": "vite", "label": "Vite" },
+        { "icon": "git", "label": "Git" },
+        { "icon": "github", "label": "GitHub" },
+        { "icon": "vscode", "label": "VS Code" },
+        { "icon": "npm", "label": "npm" },
+        { "icon": "googlechrome", "label": "Chrome" },
+        { "icon": "markdown", "label": "Markdown" },
+        { "icon": "githubactions", "label": "Actions" }
+      ]
+    },
+    {
+      "title": "CURRENTLY LEARNING · NODE.JS & BACKEND",
+      "color": "#FFD45C",
+      "direction": 1,
+      "duration": 28,
+      "learning": true,
+      "items": [
+        { "icon": "nodedotjs", "label": "Node.js" },
+        { "icon": "express", "label": "Express" },
+        { "icon": "restapi", "label": "REST APIs" },
+        { "icon": "postman", "label": "Postman" },
+        { "icon": "jsonwebtokens", "label": "JWT Auth" },
+        { "icon": "openapiinitiative", "label": "OpenAPI" },
+        { "icon": "dotenv", "label": "Env Config" },
+        { "icon": "nodemon", "label": "Nodemon" },
+        { "icon": "curl", "label": "cURL" },
+        { "icon": "gnubash", "label": "Shell CLI" },
+        { "icon": "socketdotio", "label": "Realtime" },
+        { "icon": "sqlite", "label": "SQL Basics" }
+      ]
+    }
+  ],
+  "competitive_programming": [
+    {
+      "id": "leetcode",
+      "name": "LeetCode",
+      "icon": "leetcode",
+      "bg": "#FF8A3D",
+      "started": false,
+      "handle": "",
+      "url": "",
+      "solved": null,
+      "goal": 100,
+      "metric_label": "Problems Solved",
+      "rank_label": ""
+    },
+    {
+      "id": "codechef",
+      "name": "CodeChef",
+      "icon": "codechef",
+      "bg": "#FF9EB1",
+      "started": false,
+      "handle": "",
+      "url": "",
+      "solved": null,
+      "goal": 100,
+      "metric_label": "Rating / Stars",
+      "rank_label": ""
+    },
+    {
+      "id": "geeksforgeeks",
+      "name": "GeeksforGeeks",
+      "icon": "geeksforgeeks",
+      "bg": "#8FD694",
+      "started": false,
+      "handle": "",
+      "url": "",
+      "solved": null,
+      "goal": 100,
+      "metric_label": "Coding Score",
+      "rank_label": ""
+    },
+    {
+      "id": "hackerrank",
+      "name": "HackerRank",
+      "icon": "hackerrank",
+      "bg": "#FFD45C",
+      "started": false,
+      "handle": "",
+      "url": "",
+      "solved": null,
+      "goal": 100,
+      "metric_label": "Badges / Stars",
+      "rank_label": ""
+    }
+  ],
+  "projects": [
+    {
+      "slug": "getit-media-hrms",
+      "name": "Getit Media HRMS",
+      "status": "PLAY STORE",
+      "description_lines": [
+        "Employee Management Application.",
+        "Live mobile app published on Google Play Store."
+      ],
+      "url": "https://play.google.com/store/apps/details?id=com.getitmedia.getitmediasolutions",
+      "domain_label": "play.google.com",
+      "category_pill": "Mobile App",
+      "language": "",
+      "tech_icons": [],
+      "watermark_icon": "googleplay",
+      "bg": "#FF8A3D"
+    },
+    {
+      "slug": "waylo",
+      "name": "Waylo",
+      "status": "LIVE",
+      "description_lines": [
+        "Smart Transport Management Platform.",
+        "Live web platform accessible at waylo.one."
+      ],
+      "url": "https://waylo.one/",
+      "domain_label": "waylo.one",
+      "category_pill": "Web Platform",
+      "language": "",
+      "tech_icons": [],
+      "watermark_icon": "globe",
+      "bg": "#FFD45C"
+    },
+    {
+      "slug": "buds-and-blooms",
+      "name": "Buds & Blooms",
+      "status": "LIVE",
+      "description_lines": [
+        "Business Website / Online Platform.",
+        "Live online storefront at budsndblooms.com."
+      ],
+      "url": "https://budsndblooms.com/",
+      "domain_label": "budsndblooms.com",
+      "category_pill": "Online Platform",
+      "language": "",
+      "tech_icons": [],
+      "watermark_icon": "globe",
+      "bg": "#8FD694"
+    },
+    {
+      "slug": "gp-interior",
+      "name": "GP Interior",
+      "status": "LIVE",
+      "description_lines": [
+        "Interior Design Business Website.",
+        "Live business showcase at gpinterior.in."
+      ],
+      "url": "https://gpinterior.in/",
+      "domain_label": "gpinterior.in",
+      "category_pill": "Business Website",
+      "language": "",
+      "tech_icons": [],
+      "watermark_icon": "globe",
+      "bg": "#FF9EB1"
+    },
+    {
+      "slug": "grand-bakery",
+      "name": "Grand Bakery",
+      "status": "LIVE",
+      "description_lines": [
+        "Bakery Business Website.",
+        "Live business showcase at grandbakery.in."
+      ],
+      "url": "https://grandbakery.in/",
+      "domain_label": "grandbakery.in",
+      "category_pill": "Business Website",
+      "language": "",
+      "tech_icons": [],
+      "watermark_icon": "globe",
+      "bg": "#F4B886"
+    }
+  ],
+  "links": [
+    {
+      "slug": "github",
+      "label": "GitHub",
+      "icon": "github",
+      "url": "https://github.com/Siva1014",
+      "accent": "#FF8A3D"
+    },
+    {
+      "slug": "email",
+      "label": "Email",
+      "icon": "email",
+      "url": "mailto:siva141010@gmail.com",
+      "accent": "#FFD45C"
+    },
+    {
+      "slug": "linkedin",
+      "label": "LinkedIn",
+      "icon": "linkedin",
+      "url": "",
+      "accent": "#8FD694"
+    },
+    {
+      "slug": "leetcode",
+      "label": "LeetCode",
+      "icon": "leetcode",
+      "url": "",
+      "accent": "#FF8A3D"
+    },
+    {
+      "slug": "codechef",
+      "label": "CodeChef",
+      "icon": "codechef",
+      "url": "",
+      "accent": "#FF9EB1"
+    },
+    {
+      "slug": "geeksforgeeks",
+      "label": "GeeksforGeeks",
+      "icon": "geeksforgeeks",
+      "url": "",
+      "accent": "#8FD694"
+    },
+    {
+      "slug": "hackerrank",
+      "label": "HackerRank",
+      "icon": "hackerrank",
+      "url": "",
+      "accent": "#FFD45C"
+    }
+  ],
+  "footer_text": "Thanks for stopping by — let's build something that scales."
+}
