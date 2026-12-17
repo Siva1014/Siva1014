@@ -2232,21 +2232,32 @@ def render_languages(cfg: Dict[str, Any], data: ProfileData, fonts: FontEngine) 
     w, h = W_HALF, 434
     card = SvgCard(w, h, fonts, static=STATIC_MODE, title=f"{cfg['name']} — Most Used Languages")
 
+    custom_langs = cfg.get("custom_languages") or []
+    use_custom = len(custom_langs) > 0
+
     card.add_text(28, 42, "MOST USED LANGUAGES", "b800", 20, TEXT_PRIMARY, letter_spacing=0.4)
-    card.add_text(28, 62, "real repository bytes · tilted 3D donut", "mono", 11.5, TEXT_MUTED)
-    if data.is_sample:
+    sub_txt = "core stack distribution · tilted 3D donut" if use_custom else "real repository bytes · tilted 3D donut"
+    card.add_text(28, 62, sub_txt, "mono", 11.5, TEXT_MUTED)
+    if data.is_sample and not use_custom:
         add_sample_badge(card, w - 26, 40)
 
-    langs = list(data.languages)
-    if not langs:
-        langs = [("No public code yet", 1)]
-    # Cap to top 5 + Other
-    if len(langs) > 6:
-        top5 = langs[:5]
-        other_sum = sum(v for _, v in langs[5:])
-        langs = top5 + [("Other", other_sum)]
-
-    total_bytes = max(1, sum(v for _, v in langs))
+    if use_custom:
+        total_pct = max(0.001, sum(float(item["pct"]) for item in custom_langs))
+        langs_entries = [
+            (str(item["name"]), float(item["pct"]) / total_pct, str(item.get("tag", "")))
+            for item in custom_langs[:6]
+        ]
+        total_bytes = 0
+    else:
+        langs = list(data.languages)
+        if not langs:
+            langs = [("No public code yet", 1)]
+        if len(langs) > 6:
+            top5 = langs[:5]
+            other_sum = sum(v for _, v in langs[5:])
+            langs = top5 + [("Other", other_sum)]
+        total_bytes = max(1, sum(v for _, v in langs))
+        langs_entries = [(lname, bsize / total_bytes, fmt_bytes(bsize)) for lname, bsize in langs]
 
     cx, cy = 204.0, 214.0
     rx_o, ry_o = 136.0, 74.0
@@ -2263,18 +2274,17 @@ def render_languages(cfg: Dict[str, Any], data: ProfileData, fonts: FontEngine) 
     )
     card.add(f'<ellipse cx="{fnum(cx)}" cy="{fnum(cy + dz + 14)}" rx="146" ry="72" fill="url(#donut-sh)"/>')
 
-    # Compute slice angle spans starting at angle 0.12*pi (so top language sits proudly in the front-bottom!)
+    # Compute slice angle spans starting at angle 0.08*pi (so top language sits proudly in the front-bottom!)
     slices = []
     cur_ang = 0.08 * math.pi
-    for idx, (lname, bsize) in enumerate(langs):
-        frac = bsize / total_bytes
+    for idx, (lname, frac, sub_lbl) in enumerate(langs_entries):
         span = max(0.06, frac * 2.0 * math.pi)
         col = LANG_PALETTE[idx % len(LANG_PALETTE)]
         slices.append(
             {
                 "idx": idx,
                 "name": lname,
-                "bytes": bsize,
+                "sub_lbl": sub_lbl,
                 "pct": frac * 100.0,
                 "a0": cur_ang,
                 "a1": cur_ang + span,
@@ -2350,11 +2360,12 @@ def render_languages(cfg: Dict[str, Any], data: ProfileData, fonts: FontEngine) 
         fill_w = max(4.0, bar_w * (s["pct"] / 100.0))
         card.add(f'<rect x="{fnum(leg_x + 19)}" y="{fnum(bar_y)}" width="{fnum(bar_w - 19)}" height="5" rx="2.5" fill="#1C1E24"/>')
         card.add(f'<rect x="{fnum(leg_x + 19)}" y="{fnum(bar_y)}" width="{fnum(min(bar_w - 19, fill_w))}" height="5" rx="2.5" fill="{col}"/>')
-        card.add_text(leg_x + leg_w, bar_y + 5.5, fmt_bytes(s["bytes"]), "mono", 9.8, TEXT_MUTED, anchor="end")
+        card.add_text(leg_x + leg_w, bar_y + 5.5, s["sub_lbl"], "mono", 9.8, TEXT_MUTED, anchor="end")
 
     # Footer hairline
     card.add(f'<line x1="28" y1="392" x2="{w - 28}" y2="392" stroke="{BORDER_CARD}" stroke-width="1"/>')
-    card.add_text(28, 414, f"{len(slices)} languages · {fmt_bytes(total_bytes)} total", "mono", 10.8, TEXT_MUTED)
+    foot_left = f"{len(slices)} core technologies · Flutter & Web" if use_custom else f"{len(slices)} languages · {fmt_bytes(total_bytes)} total"
+    card.add_text(28, 414, foot_left, "mono", 10.8, TEXT_MUTED)
     card.add_text(w - 28, 414, f"top: {top_lang['name']}", "mono", 10.8, top_lang["col"], anchor="end")
 
     card.add_style(

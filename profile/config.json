@@ -45,6 +45,13 @@
     "vite",
     "nodedotjs"
   ],
+  "custom_languages": [
+    { "name": "Dart", "pct": 40.0, "tag": "Flutter" },
+    { "name": "Firebase", "pct": 22.0, "tag": "Firestore & Auth" },
+    { "name": "JavaScript", "pct": 16.0, "tag": "React & Web" },
+    { "name": "HTML", "pct": 12.0, "tag": "Web Markup" },
+    { "name": "CSS", "pct": 10.0, "tag": "UI Styling" }
+  ],
   "chat": {
     "status": "online · usually replies in a commit",
     "location_tag": "pondicherry · ist",
