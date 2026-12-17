@@ -381,34 +381,16 @@ text{user-select:none;}
 @keyframes twMask3{
 0%{width:0px;}
 75%{width:0px;}
-75.61%{width:12.1px;}
-76.21%{width:24.1px;}
-76.82%{width:36.2px;}
-77.43%{width:48.2px;}
-78.04%{width:60.3px;}
-78.64%{width:72.3px;}
-79.25%{width:84.4px;}
-79.86%{width:96.4px;}
-80.46%{width:108.5px;}
-81.07%{width:120.5px;}
-81.68%{width:132.6px;}
-82.29%{width:144.6px;}
-82.89%{width:156.7px;}
-83.5%{width:168.7px;}
-94.5%{width:168.7px;}
-94.84%{width:156.7px;}
-95.17%{width:144.6px;}
-95.51%{width:132.6px;}
-95.84%{width:120.5px;}
-96.18%{width:108.5px;}
-96.51%{width:96.4px;}
-96.85%{width:84.4px;}
-97.19%{width:72.3px;}
-97.52%{width:60.3px;}
-97.86%{width:48.2px;}
-98.19%{width:36.2px;}
-98.53%{width:24.1px;}
-98.86%{width:12.1px;}
+76.7%{width:12.1px;}
+78.4%{width:24.1px;}
+80.1%{width:36.2px;}
+81.8%{width:48.2px;}
+83.5%{width:60.3px;}
+94.5%{width:60.3px;}
+95.44%{width:48.2px;}
+96.38%{width:36.2px;}
+97.32%{width:24.1px;}
+98.26%{width:12.1px;}
 99.2%{width:0px;}
 99.5%{width:0px;}
 100%{width:0px;}}
@@ -416,38 +398,20 @@ text{user-select:none;}
 0%{opacity:0;transform:translateX(0px);}
 74.9%{opacity:0;transform:translateX(0px);}
 75%{opacity:1;transform:translateX(0px);}
-75.61%{opacity:1;transform:translateX(14.1px);}
-76.21%{opacity:1;transform:translateX(26.1px);}
-76.82%{opacity:1;transform:translateX(38.2px);}
-77.43%{opacity:1;transform:translateX(50.2px);}
-78.04%{opacity:1;transform:translateX(62.3px);}
-78.64%{opacity:1;transform:translateX(74.3px);}
-79.25%{opacity:1;transform:translateX(86.4px);}
-79.86%{opacity:1;transform:translateX(98.4px);}
-80.46%{opacity:1;transform:translateX(110.5px);}
-81.07%{opacity:1;transform:translateX(122.5px);}
-81.68%{opacity:1;transform:translateX(134.6px);}
-82.29%{opacity:1;transform:translateX(146.6px);}
-82.89%{opacity:1;transform:translateX(158.7px);}
-83.5%{opacity:1;transform:translateX(170.7px);}
-85.7%{opacity:0.15;transform:translateX(170.7px);}
-87.9%{opacity:1;transform:translateX(170.7px);}
-90.1%{opacity:0.15;transform:translateX(170.7px);}
-92.3%{opacity:1;transform:translateX(170.7px);}
-94.5%{opacity:0.15;transform:translateX(170.7px);}
-94.84%{opacity:1;transform:translateX(158.7px);}
-95.17%{opacity:1;transform:translateX(146.6px);}
-95.51%{opacity:1;transform:translateX(134.6px);}
-95.84%{opacity:1;transform:translateX(122.5px);}
-96.18%{opacity:1;transform:translateX(110.5px);}
-96.51%{opacity:1;transform:translateX(98.4px);}
-96.85%{opacity:1;transform:translateX(86.4px);}
-97.19%{opacity:1;transform:translateX(74.3px);}
-97.52%{opacity:1;transform:translateX(62.3px);}
-97.86%{opacity:1;transform:translateX(50.2px);}
-98.19%{opacity:1;transform:translateX(38.2px);}
-98.53%{opacity:1;transform:translateX(26.1px);}
-98.86%{opacity:1;transform:translateX(14.1px);}
+76.7%{opacity:1;transform:translateX(14.1px);}
+78.4%{opacity:1;transform:translateX(26.1px);}
+80.1%{opacity:1;transform:translateX(38.2px);}
+81.8%{opacity:1;transform:translateX(50.2px);}
+83.5%{opacity:1;transform:translateX(62.3px);}
+85.7%{opacity:0.15;transform:translateX(62.3px);}
+87.9%{opacity:1;transform:translateX(62.3px);}
+90.1%{opacity:0.15;transform:translateX(62.3px);}
+92.3%{opacity:1;transform:translateX(62.3px);}
+94.5%{opacity:0.15;transform:translateX(62.3px);}
+95.44%{opacity:1;transform:translateX(50.2px);}
+96.38%{opacity:1;transform:translateX(38.2px);}
+97.32%{opacity:1;transform:translateX(26.1px);}
+98.26%{opacity:1;transform:translateX(14.1px);}
 99.2%{opacity:1;transform:translateX(2px);}
 99.5%{opacity:0;transform:translateX(0px);}
 100%{opacity:0;transform:translateX(0px);}}
@@ -1075,7 +1039,7 @@ text{user-select:none;}
 <rect class="tw-cur-1" x="438" y="163" width="10.5" height="21" rx="2" fill="#FF8A3D"/>
 <g class="tw-role-2" clip-path="url(#tw-clip-2)"><text x="436" y="180" font-family="'Fragment Mono',monospace" font-weight="400" font-size="19.5" fill="#FFD45C">Exploring Node.js &amp; Backend</text></g>
 <rect class="tw-cur-2" x="438" y="163" width="10.5" height="21" rx="2" fill="#FF8A3D"/>
-<g class="tw-role-3" clip-path="url(#tw-clip-3)"><text x="436" y="180" font-family="'Fragment Mono',monospace" font-weight="400" font-size="19.5" fill="#FFD45C">Building Waylo</text></g>
+<g class="tw-role-3" clip-path="url(#tw-clip-3)"><text x="436" y="180" font-family="'Fragment Mono',monospace" font-weight="400" font-size="19.5" fill="#FFD45C">Waylo</text></g>
 <rect class="tw-cur-3" x="438" y="163" width="10.5" height="21" rx="2" fill="#FF8A3D"/>
 <g transform="translate(436,206)"><path d="M8 1.5C4.96 1.5 2.5 3.96 2.5 7c0 4.05 5.5 8.5 5.5 8.5s5.5-4.45 5.5-8.5c0-3.04-2.46-5.5-5.5-5.5z" fill="none" stroke="#FF8A3D" stroke-width="1.5" stroke-linejoin="round"/><circle cx="8" cy="7" r="2" fill="#FF8A3D"/></g>
 <text x="462" y="219" font-family="'Bricolage Grotesque',sans-serif" font-weight="500" font-size="15" fill="#F3EEE6">Pondicherry, India  ·  1+ Year Experience</text>
