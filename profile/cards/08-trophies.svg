@@ -45,8 +45,8 @@ text{user-select:none;}
 <text x="121.37" y="149.8" font-family="'Bricolage Grotesque',sans-serif" font-weight="800" font-size="24" fill="#FFFFFF" text-anchor="middle" opacity="0.42">G</text>
 <text x="120.57" y="149" font-family="'Bricolage Grotesque',sans-serif" font-weight="800" font-size="24" fill="#2B1904" text-anchor="middle">G</text>
 </g>
-<text x="120.57" y="266" font-family="'Fragment Mono',monospace" font-weight="400" font-size="10.5" fill="#A29C94" text-anchor="middle" letter-spacing="0.8">COMMITS</text>
-<text x="120.57" y="290" font-family="'Bricolage Grotesque',sans-serif" font-weight="800" font-size="21" fill="#F3EEE6" text-anchor="middle">687</text>
+<text x="120.57" y="266" font-family="'Fragment Mono',monospace" font-weight="400" font-size="10.5" fill="#A29C94" text-anchor="middle" letter-spacing="0.8">CONTRIBS</text>
+<text x="120.57" y="290" font-family="'Bricolage Grotesque',sans-serif" font-weight="800" font-size="21" fill="#F3EEE6" text-anchor="middle">744</text>
 <rect x="54" y="304" width="133.14" height="6" rx="3" fill="#23262E"/>
 <rect x="54" y="304" width="133.14" height="6" rx="3" fill="#FFD45C"/>
 <text x="54" y="326" font-family="'Fragment Mono',monospace" font-weight="400" font-size="9.6" fill="#FFD45C">GOLD</text>

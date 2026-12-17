@@ -74,11 +74,11 @@ text{user-select:none;}
 <line x1="43" y1="334" x2="412" y2="334" stroke="#26292E" stroke-width="0.8" opacity="0.7"/>
 <polygon points="43.5,336 64,347 86.5,335 66,328" fill="#07080A" opacity="0.65"/>
 <g class="iso-bar" style="transform-origin:64px 343px;animation-delay:0.05s"><polygon points="46.5,142 64,151 64,343 46.5,334" fill="#FF8A3D"/><polygon points="64,151 81.5,142 81.5,334 64,343" fill="#A85B28"/><polygon points="64,133 81.5,142 64,151 46.5,142" fill="#FFA468" stroke="#FFF7EA" stroke-opacity="0.28" stroke-width="0.7"/></g>
-<g class="iso-val" style="animation-delay:0.27s"><text x="64" y="124" font-family="'Bricolage Grotesque',sans-serif" font-weight="800" font-size="14.5" fill="#F3EEE6" text-anchor="middle">687</text></g>
-<text x="64" y="370" font-family="'Fragment Mono',monospace" font-weight="400" font-size="10.8" fill="#A29C94" text-anchor="middle">Commits</text>
+<g class="iso-val" style="animation-delay:0.27s"><text x="64" y="124" font-family="'Bricolage Grotesque',sans-serif" font-weight="800" font-size="14.5" fill="#F3EEE6" text-anchor="middle">744</text></g>
+<text x="64" y="370" font-family="'Fragment Mono',monospace" font-weight="400" font-size="10.8" fill="#A29C94" text-anchor="middle">Contribs</text>
 <polygon points="105.5,336 126,347 148.5,335 128,328" fill="#07080A" opacity="0.65"/>
-<g class="iso-bar" style="transform-origin:126px 343px;animation-delay:0.12s"><polygon points="108.5,195.72 126,204.72 126,343 108.5,334" fill="#FFD45C"/><polygon points="126,204.72 143.5,195.72 143.5,334 126,343" fill="#A88C3D"/><polygon points="126,186.72 143.5,195.72 126,204.72 108.5,195.72" fill="#FFDD80" stroke="#FFF7EA" stroke-opacity="0.28" stroke-width="0.7"/></g>
-<g class="iso-val" style="animation-delay:0.34s"><text x="126" y="177.72" font-family="'Bricolage Grotesque',sans-serif" font-weight="800" font-size="14.5" fill="#F3EEE6" text-anchor="middle">54</text></g>
+<g class="iso-bar" style="transform-origin:126px 343px;animation-delay:0.12s"><polygon points="108.5,196.79 126,205.79 126,343 108.5,334" fill="#FFD45C"/><polygon points="126,205.79 143.5,196.79 143.5,334 126,343" fill="#A88C3D"/><polygon points="126,187.79 143.5,196.79 126,205.79 108.5,196.79" fill="#FFDD80" stroke="#FFF7EA" stroke-opacity="0.28" stroke-width="0.7"/></g>
+<g class="iso-val" style="animation-delay:0.34s"><text x="126" y="178.79" font-family="'Bricolage Grotesque',sans-serif" font-weight="800" font-size="14.5" fill="#F3EEE6" text-anchor="middle">54</text></g>
 <text x="126" y="370" font-family="'Fragment Mono',monospace" font-weight="400" font-size="10.8" fill="#A29C94" text-anchor="middle">PRs</text>
 <polygon points="167.5,336 188,347 210.5,335 190,328" fill="#07080A" opacity="0.65"/>
 <g class="iso-bar" style="transform-origin:188px 343px;animation-delay:0.19s"><polygon points="170.5,257.7 188,266.7 188,343 170.5,334" fill="#8FD694"/><polygon points="188,266.7 205.5,257.7 205.5,334 188,343" fill="#5E8D62"/><polygon points="188,248.7 205.5,257.7 188,266.7 170.5,257.7" fill="#A8DFAC" stroke="#FFF7EA" stroke-opacity="0.28" stroke-width="0.7"/></g>
