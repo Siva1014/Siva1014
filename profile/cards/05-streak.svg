@@ -50,7 +50,7 @@ text{user-select:none;}
 <line x1="854" y1="34" x2="854" y2="202" stroke="#26292E" stroke-width="1"/>
 <text x="213" y="108" font-family="'Bricolage Grotesque',sans-serif" font-weight="800" font-size="52" fill="#F3EEE6" text-anchor="middle">751</text>
 <text x="213" y="144" font-family="'Fragment Mono',monospace" font-weight="400" font-size="12" fill="#FF8A3D" text-anchor="middle" letter-spacing="1">TOTAL CONTRIBUTIONS</text>
-<text x="213" y="174" font-family="'Bricolage Grotesque',sans-serif" font-weight="500" font-size="13.5" fill="#A29C94" text-anchor="middle">Dec 21, 2025 – Dec 21, 2026</text>
+<text x="213" y="174" font-family="'Bricolage Grotesque',sans-serif" font-weight="500" font-size="13.5" fill="#A29C94" text-anchor="middle">Dec 21, 2025 – Dec 22, 2026</text>
 <circle cx="640" cy="48" r="34" fill="url(#flame-glow)"/>
 <circle cx="640" cy="102" r="56" fill="none" stroke="#1D2026" stroke-width="6.5"/>
 <circle class="streak-arc" cx="640" cy="102" r="56" fill="none" stroke="url(#streak-ring-grad)" stroke-width="6.5" stroke-linecap="round" stroke-dasharray="351.86" stroke-dashoffset="312.76" transform="rotate(-90 640 102)"/>
